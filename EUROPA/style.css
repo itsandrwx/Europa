@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.inicio {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.inicio h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.inicio p {
+    color: #555;
+    font-size: 18px;
+}
+
+.inicio img {
+    width: 80%;
+    max-width: 800px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.informacion {
+    padding: 40px 20px;
+    background-color: #eeeeee;
+    text-align: center;
+}
+
+.informacion h2 {
+    font-size: 32px;
+}
+
+.informacion > p {
+    max-width: 800px;
+    margin: 10px auto;
+    color: #555;
+}
+
+.datos-europa {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.datos-europa div {
+    background-color: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+}
+
+.datos-europa h3 {
+    margin-top: 0;
+}
+/* CIUDADES */
+
+.seccion-ciudades {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.seccion-ciudades h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.seccion-ciudades > p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.ciudades {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.ciudad {
+    width: 280px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.ciudad img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.ciudad h3 {
+    font-size: 24px;
+    margin: 15px 0 5px;
+}
+
+.ciudad h4 {
+    margin: 0 0 10px;
+    color: #666;
+}
+
+.ciudad p {
+    padding: 0 15px;
+    color: #555;
+}
+/* DATOS CURIOSOS */
+
+.datos {
+    padding: 50px 20px;
+    background-color: #eeeeee;
+    text-align: center;
+}
+
+.datos h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.descripcion-datos {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.tarjetas-datos {
+    max-width: 900px;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.dato {
+    background-color: white;
+
+    width: 180px;
+
+    padding: 25px 20px;
+
+    border-radius: 10px;
+}
+
+.icono {
+    font-size: 35px;
+}
+
+.dato h3 {
+    margin: 10px 0;
+}
+
+.dato p {
+    color: #555;
+    font-size: 14px;
+}
